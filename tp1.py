@@ -51,20 +51,3 @@ print (t2)
 t3=[i*i for i in t]
 print (t3)
 c = int ( input ())
-while c !=0 :
-    c--
-    if c == 0 : 
-        tx.append (15)
-imp = [1,3,5,7,9,11,13,15]
-pai = [0,2,4,6,8,10,12,14]
-i,c = 0 
-for j in range (min(len(imp,pai))):
-    if imp[i]<pai[c] :
-        tout.append(imp[i])
-        i++
-    else : 
-        tout.append(pai[c])
-        c++
-if min(len(imp,pai))==len(imp):
-    for k in range (len(imp),len(pai)):
-        tout[k]=

@@ -67,3 +67,13 @@ h=print
 h("hhh")
 h("riad")
 h("eiakd")
+print ("we are the champions",end=" ")
+print ("my friend")
+i=9
+while True :
+    break  
+print (i)
+import random 
+k = random.randint(1,100)
+print (k)
+print ("hello,world")
