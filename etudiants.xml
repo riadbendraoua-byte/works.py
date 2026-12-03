@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<etudiants>
+  <etudiant matricule="37442418" id="1" valeuer="20/200">
+    <nom>bendraoua</nom>
+    <prenom>mohamed riad</prenom>
+    <specialite>cyber security</specialite>
+  </etudiant>
+  <etudiant matricule="24359875" id="2" valeur="02029">
+    <nom>ronaldo</nom>
+    <prenom>cristiano</prenom>
+    <specialite>artificiel intelligence</specialite>
+  </etudiant>
+</etudiants>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<human>
+  <personne>
+    <name>riad</name>
+    <branch>computer science</branch>
+    <obsession>anime</obsession>
+  </personne>
+  <personne>
+    <name>walid</name>
+    <branch>not yet</branch>
+    <obsession>tchkam</obsession>
+  </personne>
+  <personne>
+    <name>rayan</name>
+    <branch>not yet</branch>
+    <obsession>crying</obsession>
+  </personne>
+  <personne>
+    <name>badyghh</name>
+    <branch>anthropologia</branch>
+    <obsession>milk</obsession>
+  </personne>
+</human>
