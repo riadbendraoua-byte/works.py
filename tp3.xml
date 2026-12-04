@@ -1,0 +1,27 @@
+<etudiants>
+  <etudiant id="bendraoua mohamed riad01/02/2007">
+    <name>bendraoua mohamed riad</name>
+    <datedenaissance>01/02/2007</datedenaissance>
+    <branch>cyber securite</branch>
+  </etudiant>
+  <etudiant id="bahaa gherdaoui00/00/0000">
+    <name>bahaa gherdaoui</name>
+    <datedenaissance>00/00/0000</datedenaissance>
+    <branch>cyber securite</branch>
+  </etudiant>
+  <etudiant id="yaakoub dehmani20/20/2006">
+    <name>yaakoub dehmani</name>
+    <datedenaissance>20/20/2006</datedenaissance>
+    <branch>data sience</branch>
+  </etudiant>
+  <etudiant id="moez laarg20/30/2003">
+    <name>moez laarg</name>
+    <datedenaissance>20/30/2003</datedenaissance>
+    <branch>artificial intelligence</branch>
+  </etudiant>
+  <etudiant id="bendraoua abderrahman23/06/1967">
+    <name>bendraoua abderrahman</name>
+    <datedenaissance>23/06/1967</datedenaissance>
+    <branch>sante public</branch>
+  </etudiant>
+</etudiants>
