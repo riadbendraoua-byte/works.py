@@ -23,4 +23,20 @@
     <datedecrea>15/11/2021</datedecrea>
     <statut>active</statut>
   </utilisateur>
+  <utilisateur>
+    <identifient>a,dk</identifient>
+    <name>rtjd</name>
+    <adresseelec>walid@gmail</adresseelec>
+    <service>comptabilite</service>
+    <datedecrea>mm/dd/yyyy</datedecrea>
+    <statut>blocque</statut>
+  </utilisateur>
+  <utilisateur>
+    <identifient>2993</identifient>
+    <name>uus</name>
+    <adresseelec>uus</adresseelec>
+    <service>informatique</service>
+    <datedecrea>iwiiw</datedecrea>
+    <statut>iwiiw</statut>
+  </utilisateur>
 </utlisateurs>

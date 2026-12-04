@@ -1,14 +1,23 @@
 import xml.etree.ElementTree as et
 tree = et.parse("employe.xml")
 utilisateurs = tree.getroot()
-def adduser (id,name,adr,ser,date,statut):
+class user :
+    def __init__(self,id,name,adresse,service,date,statut):
+        self.id=id
+        self.name=name
+        self.adresse=adresse
+        self.service=service
+        self.date=date
+        self.statut=statut
+        
+def adduser (usr):
     utilisateur = et.SubElement(utilisateurs,"utilisateur")
-    et.SubElement(utilisateur,"identifient").text=id
-    et.SubElement(utilisateur,"name").text=name
-    et.SubElement(utilisateur,"adresseelec").text=adr
-    et.SubElement(utilisateur,"service").text=ser
-    et.SubElement(utilisateur,"datedecrea").text=date
-    et.SubElement(utilisateur,"statut").text=statut
+    et.SubElement(utilisateur,"identifient").text=usr.id
+    et.SubElement(utilisateur,"name").text=usr.name
+    et.SubElement(utilisateur,"adresseelec").text=usr.name
+    et.SubElement(utilisateur,"service").text=usr.service
+    et.SubElement(utilisateur,"datedecrea").text=usr.date
+    et.SubElement(utilisateur,"statut").text=usr.date
     et.indent(utilisateurs)
     et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
 #aficher tout les utilisateur
@@ -63,11 +72,15 @@ def numberadrs ():
     l = []
     for per in utilisateurs :
         l.append(per.find("adresseelec").text)
-    for i in range(0,len(l)):
-        for j in range (i+1,len(l)-i):
-            print (i,j,len(l))
-            if l[i]==l[j]:
-                l.remove(l[j])
-    return len (l)
-
-print (numberadrs())
+    i=set(l)
+    return len(i)
+def modifierstatut (usr,id,statut):
+    for per in utilisateurs:
+        if per.find("identifient").text == id :
+            per.find("statut").text = statut
+        et.indent(utilisateurs)
+        et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
+modifierstatut("20243744","active")
+u1 = user ("2993","uus","hdhd","informatique","iwiiw")
+adduser(u1)
+                                           
