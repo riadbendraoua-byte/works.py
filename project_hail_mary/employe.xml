@@ -23,4 +23,20 @@
     <datedecrea>12/12/2015</datedecrea>
     <statut>bloques</statut>
   </utilisateur>
+  <utilisateur>
+    <identifient>04</identifient>
+    <name>bengrina</name>
+    <adresseelec>bengrina</adresseelec>
+    <service>administration</service>
+    <datedecrea>12/12/2015</datedecrea>
+    <statut>disactive</statut>
+  </utilisateur>
+  <utilisateur>
+    <identifient>05</identifient>
+    <name>yaakoub</name>
+    <adresseelec>yaakoub</adresseelec>
+    <service>comptabilite</service>
+    <datedecrea>12/042014</datedecrea>
+    <statut>disactive</statut>
+  </utilisateur>
 </utlisateurs>
