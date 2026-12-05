@@ -4,15 +4,15 @@
     <name>riad</name>
     <adresseelec>riad</adresseelec>
     <service>informatique</service>
-    <datedecrea>2010029</datedecrea>
-    <statut>active</statut>
+    <datedecrea>01/02/2007</datedecrea>
+    <statut>bloques</statut>
   </utilisateur>
   <utilisateur>
     <identifient>02</identifient>
     <name>bahaa</name>
     <adresseelec>bahaa</adresseelec>
     <service>informatique</service>
-    <datedecrea>2010029</datedecrea>
+    <datedecrea>01/05/2008</datedecrea>
     <statut>active</statut>
   </utilisateur>
   <utilisateur>
@@ -36,7 +36,7 @@
     <name>yaakoub</name>
     <adresseelec>yaakoub</adresseelec>
     <service>comptabilite</service>
-    <datedecrea>12/042014</datedecrea>
+    <datedecrea>12/04/2014</datedecrea>
     <statut>disactive</statut>
   </utilisateur>
 </utlisateurs>

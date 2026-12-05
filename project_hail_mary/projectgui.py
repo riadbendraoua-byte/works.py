@@ -45,7 +45,7 @@ def afficheusers ():
     viderframe(frame3)
     tk.Label(frame3,text="les utilisateurs :",font=("Arial",30),bg=bgc,fg=forbutt).pack(pady=(0,20))
     for per in l :
-            texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+            texti = f"utlisateur : {per.name} se identifient : {per.id} travaille dans le service {per.service} creer ce compte le {per.datedecrea} ce statut {per.statut}"
             tk.Label(frame3,text=texti,bg=bgc,fg=forbutt,font=("Arial",14)).pack(side="top",pady=(0,20),fill="both")
     tk.Label(frame3,text="cest tout",bg=bgc,fg=forbutt).pack(pady=(0,200))
 
@@ -80,7 +80,7 @@ def recherchservice ():
              tk.Label(frame3,text="resultat de recherch :",font=("Arial",30),bg=bgc,fg=forbutt).pack(pady=(0,20))
              for per in l :
                   if per.service == vleur :
-                       texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+                       texti = f"name {per.name} et se identifient est {per.id}"
                        tk.Label(frame3,text=texti,bg=bgc,fg=forbutt,font=("Arial",14)).pack(pady=(0,20))
              tk.Label(frame3,text="cest tout",bg=bgc,fg=forbutt).pack(pady=(0,200))
         tk.Button(frame3,text="recherche",bg=futc,fg=forbutt,activebackground=butc,activeforeground=forbutt,command=valid).pack(pady=(0,100))
@@ -104,7 +104,7 @@ def numbyser ():
                 hr =hr+1
             elif per.service == "comptabilite":
                 c=c+1
-            elif per.service== "adminstration":
+            elif per.service== "administration":
                 a=a+1
     nums = [i,c,hr,a]
     return nums
@@ -175,7 +175,7 @@ butt4 =tk.Button(frame2,text="afficher les comptes bloques",activeforeground=for
 butt5 =tk.Button(frame2,text="afficher les statistiques",activeforeground=forbutt,fg=forbutt,activebackground=butc,bg=futc,relief="flat",command=statics)
 butt6 =tk.Button(frame2,text="modifier le statut dun compte",activeforeground=forbutt,fg=forbutt,activebackground=butc,bg=futc,relief="flat",command=changestatut)
 butt7 =tk.Button(frame2,text="suvegarder",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="green",relief="flat",command=sauvegarder)
-butt8 =tk.Button(frame2,text="quitter",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="red",relief="flat")
+butt8 =tk.Button(frame2,text="quitter",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="red",command=window.destroy,relief="flat")
 frame3.configure(bg=bgc)
 butt1.grid(row=0,column=0,ipadx="90",ipady="40",sticky="w,e,n,s")
 butt2.grid(row=0,column=1,ipadx="90",ipady="40",sticky="w,e,n,s")
