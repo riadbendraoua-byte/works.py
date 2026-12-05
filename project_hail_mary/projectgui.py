@@ -8,9 +8,11 @@ class utilisateur :
         self.statut=statut
 import xml.etree.ElementTree as et
 import tkinter as tk 
+from tkinter import ttk
 window = tk.Tk()
 window.title("application de gestion des comptes de system informatique")
 window.geometry("1600x1000")
+window.configure(bg="#1e2430")
 frame1 = tk.Frame(window,bg="black")#menu
 frame2 = tk.Frame(window)#mili
 frame3 = tk.Frame(window)#bottom
@@ -40,47 +42,52 @@ def viderframe (frame):
           w.destroy()
 def afficheusers ():
     viderframe(frame3)
+    tk.Label(frame3,text="les utilisateurs :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
     for per in l :
-         texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-         tk.Label(frame3,text=texti,font=("Arial",14)).pack(side="top",pady=(0,15),fill="both")
+            texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+            tk.Label(frame3,text=texti,bg="#1e2430",fg="#ffffff",font=("Arial",14)).pack(side="top",pady=(0,20),fill="both")
+    tk.Label(frame3,text="cest tout",bg="#1e2430",fg="#ffffff").pack(pady=(0,200))
 
 def rechercherid ():
     viderframe(frame3)
-   
+    tk.Label(frame3,text="recherch par identifient :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
     def valid ():
         idk = ent.get()
         viderframe(frame3)
-        
+        tk.Label(frame3,text="resultat de rechrech :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,100))
         for per in l :
             if per.id == str(idk) :
                 texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-                tk.Label(frame3,text=texti,font=("Arial",14)).pack(pady=(0,100))
-    tk.Label(frame3,text="donne un id").pack()
+                tk.Label(frame3,text=texti,fg="#ffffff",bg="#1e2430",font=("Arial",14)).pack(pady=(0,20))
+        tk.Label(frame3,text="cest tout",bg="#1e2430",fg="#ffffff").pack(pady=(0,200))
+    tk.Label(frame3,bg="#1e2430",fg="#ffffff",text="donne un id").pack(pady=(0,20))
     ent=tk.Entry(frame3,width=30)
     ent.pack(fill="both",side="top",pady=(0,10))
-    tk.Button(frame3,text="valider",command=valid).pack(pady=(0,150))
+    tk.Button(frame3,bg="#3b82f6",text="valider",command=valid).pack(pady=(0,250))
         
 def recherchservice ():
         viderframe(frame3)
+        tk.Label(frame3,text="recherch par service :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
         service = tk.StringVar(value="informatique")
-        tk.Radiobutton(frame3,text="informatique",variable=service,value="informatique").pack(pady=(0,0),anchor="w")
-        tk.Radiobutton(frame3,text="comptabilite",variable=service,value="comptabilite").pack(pady=(0,0),anchor="w")
-        tk.Radiobutton(frame3,text="ressource humain",variable=service,value="ressorchumain").pack(pady=(0,0),anchor="w")
-        tk.Radiobutton(frame3,text="adminstration",variable=service,value="admenistration").pack(pady=(0,100),anchor="w")
+        tk.Radiobutton(frame3,text="informatique",bg="#1e2430",fg="#ffffff",activeforeground="#ffffff",highlightthickness=0,bd=0,activebackground="#1e2430",border=None,variable=service,value="informatique").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="comptabilite",bg="#1e2430",fg="#ffffff",activeforeground="#ffffff",highlightthickness=0,bd=0,activebackground="#1e2430",variable=service,value="comptabilite").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="ressource humain",bg="#1e2430",fg="#ffffff",activeforeground="#ffffff",highlightthickness=0,bd=0,activebackground="#1e2430",variable=service,value="ressorchumain").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="adminstration",bg="#1e2430",fg="#ffffff",activeforeground="#ffffff",highlightthickness=0,bd=0,activebackground="#1e2430",variable=service,value="admenistration").pack(pady=(0,100),anchor="w")
         def valid ():
              viderframe(frame3)
              vleur = service.get()
+             tk.Label(frame3,text="resultat de recherch :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
              for per in l :
                   if per.service == vleur :
                        texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-                       tk.Label(frame3,text=texti,font=("Arial",14)).pack(pady=(0,100))
+                       tk.Label(frame3,text=texti,bg="#1e2430",fg="#ffffff",font=("Arial",14)).pack(pady=(0,100))
         tk.Button(frame3,text="recherche",command=valid).pack(pady=(0,100))
 def affichbloc ():
     viderframe(frame3)
     for per in l :
          if per.statut == "bloques":
             textio = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-            tk.Label(frame3,text=textio,font=("Arial",14)).pack(side="top",pady=(0,15),fill="both")
+            tk.Label(frame3,text=textio,bg="#1e2430",fg="#ffffff",font=("Arial",14)).pack(side="top",pady=(0,150),fill="both")
 def numberdeutil ():
     return len (l)
 def numbyser ():
@@ -104,7 +111,7 @@ def numberactive ():
     for per in l :
               if per.statut=="active":
                    s=s+1
-    return("number of active users",s)
+    return s
 def numberofdeffadress ():
      lis = []
      i={}
@@ -114,20 +121,24 @@ def numberofdeffadress ():
      return len(i)
 def statics ():
      viderframe(frame3)
-     liu = numbyser()
-     tk.Label(frame3,text="")
-def changestatut (id,dess):
-    for per in l :
-        if per.id == id :
-            if dess is None :
-                 if per.statut == "active":
-                      per.statut = "disactive"
-                 elif per.statut == "disactive":
-                      per.statut = "active"
-                 else :
-                      per.statut = "active"
-            else :
-                 per.statut = dess
+     liu = numbyser() 
+     tk.Label(frame3,text="statistques :",font=("Arial",30),bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des utilisateurs de service informatique est :{liu[0]}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des utilisateurs de service comptabilite est :{liu[1]}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des utilisateurs de service ressources humain est :{liu[2]}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des utilisateurs de service administration est :{liu[3]}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre total des utilisateurs est : {numberdeutil()}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des utilisateurs active est :{numberactive()}",bg="#1e2430",fg="#ffffff").pack(pady=(0,20))
+     tk.Label(frame3,text=f"le nombre des adresses electronics differente est :{numberofdeffadress()}",bg="#1e2430",fg="#ffffff").pack(pady=(0,100))
+def changestatut ():
+    viderframe(frame3)
+    tk.Label(frame3,text="changement du statut :",bg="#1e2430",fg="#ffffff",font=("Arial",30)).grid(row=0,column=0)
+    comb = tk.StringVar()
+    combo = ttk.Combobox(frame3,textvariable=comb,state="readonly",values=["active","disactive","bloques"])
+    combo.current(0)
+    combo.grid(row=0,column=1)
+    ent = tk.Entry(frame3,width="30")
+    ent.grid(row=1,column=1)
 def sauvegarder ():
      for per in l :
           for pert in utilisateurs:
@@ -138,18 +149,16 @@ def sauvegarder ():
                     pert.find("statut").text=per.statut
      et.indent(utilisateurs)
      et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
-changestatut("202437442418","active")
-sauvegarder()
-print (statics())
 
-butt1=tk.Button(frame2,text="afficher les utilisateurs",command=afficheusers)
-butt2 =tk.Button(frame2,text="rechrcher par id",command=rechercherid)
-butt3 =tk.Button(frame2,text="rechrcher par services",command=recherchservice)
-butt4 =tk.Button(frame2,text="afficher les comptes bloques",command=affichbloc)
-butt5 =tk.Button(frame2,text="afficher les statistiques",command=statics)
-butt6 =tk.Button(frame2,text="modifier le statut dun compte",command=changestatut)
-butt7 =tk.Button(frame2,text="suvegarder",command=sauvegarder)
-butt8 =tk.Button(frame2,text="quitter")
+butt1=tk.Button(frame2,text="afficher les utilisateurs",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=afficheusers)
+butt2 =tk.Button(frame2,text="rechrcher par id",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=rechercherid)
+butt3 =tk.Button(frame2,text="rechrcher par services",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=recherchservice)
+butt4 =tk.Button(frame2,text="afficher les comptes bloques",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=affichbloc)
+butt5 =tk.Button(frame2,text="afficher les statistiques",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=statics)
+butt6 =tk.Button(frame2,text="modifier le statut dun compte",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",bg="#3b82f6",relief="flat",command=changestatut)
+butt7 =tk.Button(frame2,text="suvegarder",bg="#3b82f6",activeforeground="#ffffff",fg="#ffffff",activebackground="#2563eb",relief="flat",command=sauvegarder)
+butt8 =tk.Button(frame2,text="quitter",bg="#3b82f6",activeforeground="#ffffff",fg="#ffffff",activebackground="#ef4444",relief="flat")
+frame3.configure(bg="#1e2430")
 butt1.grid(row=0,column=0,ipadx="90",ipady="40",sticky="w,e,n,s")
 butt2.grid(row=0,column=1,ipadx="90",ipady="40",sticky="w,e,n,s")
 butt3.grid(row=1,column=0,ipadx="90",ipady="40",sticky="w,e,n,s")
