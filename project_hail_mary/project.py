@@ -80,5 +80,5 @@ def modifierstatut (id,statut):
             per.find("statut").text = statut
         et.indent(utilisateurs)
         et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
-u2=user("02","bahaa","bahaa@gmail.com","informatique","2010029","active")
-adduser(u2)
+u3=user("03","badro","badro@gmail.com","comptabilite","12/12/2015","bloques")
+adduser(u3)

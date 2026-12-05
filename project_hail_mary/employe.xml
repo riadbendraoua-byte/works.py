@@ -13,6 +13,14 @@
     <adresseelec>bahaa</adresseelec>
     <service>informatique</service>
     <datedecrea>2010029</datedecrea>
-    <statut>2010029</statut>
+    <statut>active</statut>
+  </utilisateur>
+  <utilisateur>
+    <identifient>03</identifient>
+    <name>badro</name>
+    <adresseelec>badro</adresseelec>
+    <service>comptabilite</service>
+    <datedecrea>12/12/2015</datedecrea>
+    <statut>bloques</statut>
   </utilisateur>
 </utlisateurs>

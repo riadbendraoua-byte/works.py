@@ -42,32 +42,45 @@ def afficheusers ():
     viderframe(frame3)
     for per in l :
          texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-         tk.Label(frame3,text=texti,font=("Arial",14)).pack(side="top",pady=(0,150),fill="both")
+         tk.Label(frame3,text=texti,font=("Arial",14)).pack(side="top",pady=(0,15),fill="both")
 
 def rechercherid ():
     viderframe(frame3)
-    tk.Label(frame3,text="donne un id").pack()
-    ent=tk.Entry(frame3,width=30).pack(fill="both",side="top",pady=(0,10))
+   
     def valid ():
-        return ent.get()
-    tk.Button(frame3,text="valider",command=valid).pack(pady=(0,350))
-    for per in l :
-         if per.id == valid() :
-               texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
-               tk.Label(frame3,text=texti,font=("Arial",14)).pack(side="top",pady=(0,150),fill="both")
-def valid ():
-     return ent.get()
-def recherchservice (service):
-    for per in l :
-        if per.service == service :
-            print ("name ",per.name,end="|")
-            print ("with id :",per.id,end="|")
-            print ("and his adresse :",per.adresseelec,end="|")
-            print("the user is ",per.statut,"join the work in ",per.datedecrea)      
+        idk = ent.get()
+        viderframe(frame3)
+        
+        for per in l :
+            if per.id == str(idk) :
+                texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+                tk.Label(frame3,text=texti,font=("Arial",14)).pack(pady=(0,100))
+    tk.Label(frame3,text="donne un id").pack()
+    ent=tk.Entry(frame3,width=30)
+    ent.pack(fill="both",side="top",pady=(0,10))
+    tk.Button(frame3,text="valider",command=valid).pack(pady=(0,150))
+        
+def recherchservice ():
+        viderframe(frame3)
+        service = tk.StringVar(value="informatique")
+        tk.Radiobutton(frame3,text="informatique",variable=service,value="informatique").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="comptabilite",variable=service,value="comptabilite").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="ressource humain",variable=service,value="ressorchumain").pack(pady=(0,0),anchor="w")
+        tk.Radiobutton(frame3,text="adminstration",variable=service,value="admenistration").pack(pady=(0,100),anchor="w")
+        def valid ():
+             viderframe(frame3)
+             vleur = service.get()
+             for per in l :
+                  if per.service == vleur :
+                       texti = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+                       tk.Label(frame3,text=texti,font=("Arial",14)).pack(pady=(0,100))
+        tk.Button(frame3,text="recherche",command=valid).pack(pady=(0,100))
 def affichbloc ():
+    viderframe(frame3)
     for per in l :
-        if per.statut == "bloque":
-              f"name {per.name} with id :{per.id},and his adresse :{per.adresseelec},the user is {per.statut},inper.servicejoin the work in {per.datedecrea}"
+         if per.statut == "bloques":
+            textio = f"name {per.name} id {per.id} service {per.service} date de creation {per.datedecrea}statut {per.statut}"
+            tk.Label(frame3,text=textio,font=("Arial",14)).pack(side="top",pady=(0,15),fill="both")
 def numberdeutil ():
     return len (l)
 def numbyser ():
@@ -100,8 +113,9 @@ def numberofdeffadress ():
      i=set(lis)
      return len(i)
 def statics ():
+     viderframe(frame3)
      liu = numbyser()
-     return f"nombre total dutilisateur {numberdeutil()}et le nombre par service est informatique : {liu[0]}comptabilite {liu[1]} ressources humain {liu[2]} et adminisration {liu[3]} et {numberactive()} et le nombre des emails defferents {numberofdeffadress()}"
+     tk.Label(frame3,text="")
 def changestatut (id,dess):
     for per in l :
         if per.id == id :
