@@ -1,42 +1,18 @@
 <utlisateurs>
   <utilisateur>
-    <identifient>20243744</identifient>
+    <identifient>01</identifient>
     <name>riad</name>
-    <adresseelec>riad@gmail</adresseelec>
+    <adresseelec>riad</adresseelec>
     <service>informatique</service>
-    <datedecrea>02/02/2024</datedecrea>
-    <statut>active</statut>
+    <datedecrea>2010029</datedecrea>
+    <statut>2010029</statut>
   </utilisateur>
   <utilisateur>
-    <identifient>ajjsj</identifient>
-    <name>walid</name>
-    <adresseelec>riad@gmail</adresseelec>
+    <identifient>02</identifient>
+    <name>bahaa</name>
+    <adresseelec>bahaa</adresseelec>
     <service>informatique</service>
-    <datedecrea>27/11/2013</datedecrea>
-    <statut>active</statut>
-  </utilisateur>
-  <utilisateur>
-    <identifient>qwer</identifient>
-    <name>rayan</name>
-    <adresseelec>riad@gmail</adresseelec>
-    <service>informatique</service>
-    <datedecrea>15/11/2021</datedecrea>
-    <statut>active</statut>
-  </utilisateur>
-  <utilisateur>
-    <identifient>a,dk</identifient>
-    <name>rtjd</name>
-    <adresseelec>walid@gmail</adresseelec>
-    <service>comptabilite</service>
-    <datedecrea>mm/dd/yyyy</datedecrea>
-    <statut>blocque</statut>
-  </utilisateur>
-  <utilisateur>
-    <identifient>2993</identifient>
-    <name>uus</name>
-    <adresseelec>uus</adresseelec>
-    <service>informatique</service>
-    <datedecrea>iwiiw</datedecrea>
-    <statut>iwiiw</statut>
+    <datedecrea>2010029</datedecrea>
+    <statut>2010029</statut>
   </utilisateur>
 </utlisateurs>

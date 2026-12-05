@@ -74,13 +74,11 @@ def numberadrs ():
         l.append(per.find("adresseelec").text)
     i=set(l)
     return len(i)
-def modifierstatut (usr,id,statut):
+def modifierstatut (id,statut):
     for per in utilisateurs:
         if per.find("identifient").text == id :
             per.find("statut").text = statut
         et.indent(utilisateurs)
         et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
-modifierstatut("20243744","active")
-u1 = user ("2993","uus","hdhd","informatique","iwiiw")
-adduser(u1)
-                                           
+u2=user("02","bahaa","bahaa@gmail.com","informatique","2010029","active")
+adduser(u2)
