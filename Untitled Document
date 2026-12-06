@@ -1,0 +1,8 @@
+ def valid ():
+         ident = str(ent.get())
+         stat = comb.get()
+         for per in l :
+              if per.id == ident :
+                   per.statut=stat
+         viderframe(frame3)
+         tk.Label(frame3,text="procedure terminer , clicker sur button sauvegarder pour sauvgarder dans xml").pack(pady=(0,250))

@@ -5,7 +5,7 @@
     <adresseelec>riad</adresseelec>
     <service>informatique</service>
     <datedecrea>01/02/2007</datedecrea>
-    <statut>bloques</statut>
+    <statut>active</statut>
   </utilisateur>
   <utilisateur>
     <identifient>02</identifient>
@@ -21,7 +21,7 @@
     <adresseelec>badro</adresseelec>
     <service>comptabilite</service>
     <datedecrea>12/12/2015</datedecrea>
-    <statut>bloques</statut>
+    <statut>active</statut>
   </utilisateur>
   <utilisateur>
     <identifient>04</identifient>
@@ -29,7 +29,7 @@
     <adresseelec>bengrina</adresseelec>
     <service>administration</service>
     <datedecrea>12/12/2015</datedecrea>
-    <statut>disactive</statut>
+    <statut>active</statut>
   </utilisateur>
   <utilisateur>
     <identifient>05</identifient>
@@ -37,6 +37,6 @@
     <adresseelec>yaakoub</adresseelec>
     <service>comptabilite</service>
     <datedecrea>12/04/2014</datedecrea>
-    <statut>disactive</statut>
+    <statut>active</statut>
   </utilisateur>
 </utlisateurs>

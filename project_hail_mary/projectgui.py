@@ -174,7 +174,7 @@ butt3 =tk.Button(frame2,text="rechrcher par services",activeforeground=forbutt,f
 butt4 =tk.Button(frame2,text="afficher les comptes bloques",activeforeground=forbutt,fg=forbutt,activebackground=butc,bg=futc,relief="flat",command=affichbloc)
 butt5 =tk.Button(frame2,text="afficher les statistiques",activeforeground=forbutt,fg=forbutt,activebackground=butc,bg=futc,relief="flat",command=statics)
 butt6 =tk.Button(frame2,text="modifier le statut dun compte",activeforeground=forbutt,fg=forbutt,activebackground=butc,bg=futc,relief="flat",command=changestatut)
-butt7 =tk.Button(frame2,text="suvegarder",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="green",relief="flat",command=sauvegarder)
+butt7 =tk.Button(frame2,text="sauvegarder",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="green",relief="flat",command=sauvegarder)
 butt8 =tk.Button(frame2,text="quitter",bg=futc,activeforeground=forbutt,fg=forbutt,activebackground="red",command=window.destroy,relief="flat")
 frame3.configure(bg=bgc)
 butt1.grid(row=0,column=0,ipadx="90",ipady="40",sticky="w,e,n,s")
