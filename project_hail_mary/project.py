@@ -81,4 +81,4 @@ def modifierstatut (id,statut):
         et.indent(utilisateurs)
         et.ElementTree(utilisateurs).write("employe.xml",encoding="utf-8")
 u4=user("03","yaakoub","yaakoub@gmail.com","comptabilite","12/042014","active")
-adduser(u4)
+

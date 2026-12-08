@@ -13,7 +13,7 @@
     <adresseelec>bahaa</adresseelec>
     <service>informatique</service>
     <datedecrea>01/05/2008</datedecrea>
-    <statut>active</statut>
+    <statut>disactive</statut>
   </utilisateur>
   <utilisateur>
     <identifient>03</identifient>
@@ -21,7 +21,7 @@
     <adresseelec>badro</adresseelec>
     <service>comptabilite</service>
     <datedecrea>12/12/2015</datedecrea>
-    <statut>active</statut>
+    <statut>bloques</statut>
   </utilisateur>
   <utilisateur>
     <identifient>04</identifient>
@@ -29,7 +29,7 @@
     <adresseelec>bengrina</adresseelec>
     <service>administration</service>
     <datedecrea>12/12/2015</datedecrea>
-    <statut>active</statut>
+    <statut>bloques</statut>
   </utilisateur>
   <utilisateur>
     <identifient>05</identifient>
